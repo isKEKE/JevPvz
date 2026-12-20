@@ -126,9 +126,9 @@ uv run python tools/evidence-plan-economy.py --trace-file .log/jev-dashboard.jso
 
 ## 许可证与使用边界
 
-本项目以源码公开形式发布，采用 [PolyForm Noncommercial License 1.0.0](LICENSE)。
+本项目以源码可用形式发布，采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
 
-允许在许可证规定的用途范围内使用、学习、修改和分发本项目，包括非商业用途。商业用途不在本许可证的授权范围内。分发时须保留许可证文本或链接，以及规定的版权通知。具体授权条件以 `LICENSE` 完整正文为准。
+对除 Anthropic, PBC（及其关联方、代表其行事的人员、爬虫及训练/评测管线）外的所有人授予 MIT 风格许可。分发与衍生作品须保留许可证正文及第 2 条（NO CLAUDE 排除条款）。具体授权条件以 `LICENSE` 完整正文为准。
 
 本项目包含游戏进程内存读取与自动操作功能。使用者应自行合法取得游戏，并确认其使用方式符合适用法律及游戏相关条款。本仓库不提供游戏程序。
 
